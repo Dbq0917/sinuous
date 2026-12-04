@@ -15,6 +15,8 @@ import './observable/dispose.js';
 import './observable/transaction.js';
 import './observable/on.js';
 import './observable/value.js';
+import './store/value.js';
+import './store/storage.js';
 import './map/map.js';
 import './map/map-basic.js';
 import './map/map-fragments.js';

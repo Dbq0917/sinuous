@@ -81,6 +81,7 @@ module.exports = function(config) {
             'sinuous/h': __dirname + '/src/h.js',
             'sinuous/htm': __dirname + '/src/htm.js',
             'sinuous/observable': __dirname + '/src/observable.js',
+            'sinuous/store': __dirname + '/src/store.js',
             'sinuous/template': __dirname + '/src/template.js',
             'sinuous/hydrate': __dirname + '/src/hydrate.js',
             'sinuous/map': __dirname + '/src/map.js',

@@ -29,6 +29,9 @@
     "./observable": {
       "import": "./src/observable.js"
     },
+    "./store": {
+      "import": "./src/store.js"
+    },
     "./template": {
       "import": "./src/template.js"
     }
